@@ -1,8 +1,8 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.2.zip",
-  "fileName": "DropXV1.9.2.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.3.zip",
+  "fileName": "DropXV1.9.3.zip",
   "notes": [
     "Production onedir updater release.",
     "Startup update checks and manual Check Updates are enabled.",
