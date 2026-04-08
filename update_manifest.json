@@ -1,11 +1,10 @@
 {
-  "version": "1.9.5",
+  "version": "1.9.6",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.5.zip",
-  "fileName": "DropXV1.9.5.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.6.zip",
+  "fileName": "DropXV1.9.6.zip",
   "notes": [
-    "Test update: Reset HWID button on login screen",
-    "Fixed password dialog with Cancel/Confirm buttons",
-    "Guide and Legal windows now center on parent window"
+    "Test: Verifying update prompt appears before auto-install",
+    "This update should show a Yes/No dialog before downloading"
   ]
 }

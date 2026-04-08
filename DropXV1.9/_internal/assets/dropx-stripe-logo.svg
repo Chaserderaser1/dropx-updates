@@ -1,0 +1,9 @@
+<svg width="1400" height="360" viewBox="0 0 1400 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="360" rx="24" fill="white"/>
+  <circle cx="180" cy="180" r="124" fill="#132544"/>
+  <circle cx="180" cy="180" r="95" stroke="#38E7FF" stroke-width="20"/>
+  <path d="M149 224L177 131" stroke="#8A6BFF" stroke-width="24" stroke-linecap="round"/>
+  <path d="M194 224L222 131" stroke="#38E7FF" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="232" cy="119" r="9" fill="#38E7FF"/>
+  <text x="340" y="228" fill="#132544" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="164" font-weight="700" letter-spacing="-4">DropX</text>
+</svg>

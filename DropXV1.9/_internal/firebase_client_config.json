@@ -1,0 +1,9 @@
+{
+  "apiKey": "AIzaSyC_YTR6vto3jvFuGjk0p2lNk90QaCcQi5I",
+  "projectId": "feathertts-licensing",
+  "paymentLinkUrl": "https://buy.stripe.com/test_dRm00j2B6gNmaOWeTJbII01",
+  "backendBaseUrl": "https://dropxv1.netlify.app",
+  "updateMetadataUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/update_manifest.json",
+  "adminEmail": "satterly29@gmail.com",
+  "usernameDomain": "dropx.local"
+}
