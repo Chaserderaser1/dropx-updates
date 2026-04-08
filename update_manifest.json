@@ -1,11 +1,11 @@
 {
-  "version": "1.9.14",
+  "version": "1.9.15",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.14.zip",
-  "fileName": "DropXV1.9.14.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.15.zip",
+  "fileName": "DropXV1.9.15.zip",
   "notes": [
-    "Helper-based auto-relaunch updater release for DropX 1.9.14",
-    "Validation release for testing helper-driven relaunch from DropX 1.9.13",
+    "Windowless helper relaunch updater release for DropX 1.9.15",
+    "DropX now auto-relaunches after update without showing a cmd helper window",
     "Email verification flow improvements in the EXE",
     "Expanded Discord account linking and license commands"
   ]
