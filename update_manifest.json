@@ -1,11 +1,11 @@
 {
-  "version": "1.9.10",
+  "version": "1.9.11",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.10.zip",
-  "fileName": "DropXV1.9.10.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.11.zip",
+  "fileName": "DropXV1.9.11.zip",
   "notes": [
-    "Auto-relaunch updater release for DropX 1.9.10",
-    "DropX now reopens automatically after an update is applied",
+    "Hardened auto-relaunch updater release for DropX 1.9.11",
+    "DropX now retries reopening automatically after an update is applied",
     "Email verification flow improvements in the EXE",
     "Expanded Discord account linking and license commands"
   ]
