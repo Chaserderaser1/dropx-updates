@@ -1,11 +1,11 @@
 {
-  "version": "1.9.15",
+  "version": "1.9.16",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.15.zip",
-  "fileName": "DropXV1.9.15.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.16.zip",
+  "fileName": "DropXV1.9.16.zip",
   "notes": [
-    "Windowless helper relaunch updater release for DropX 1.9.15",
-    "DropX now auto-relaunches after update without showing a cmd helper window",
+    "Hidden PowerShell updater release for DropX 1.9.16",
+    "DropX now updates and relaunches through hidden PowerShell scripts without visible cmd windows",
     "Email verification flow improvements in the EXE",
     "Expanded Discord account linking and license commands"
   ]
