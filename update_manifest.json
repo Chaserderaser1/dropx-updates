@@ -1,12 +1,11 @@
 {
-  "version": "1.9.16",
+  "version": "1.9.17",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.16.zip",
-  "fileName": "DropXV1.9.16.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.17.zip",
+  "fileName": "DropXV1.9.17.zip",
   "notes": [
-    "Hidden PowerShell updater release for DropX 1.9.16",
-    "DropX now updates and relaunches through hidden PowerShell scripts without visible cmd windows",
-    "Email verification flow improvements in the EXE",
-    "Expanded Discord account linking and license commands"
+    "Version-only updater test release for DropX 1.9.17",
+    "No meaningful feature change is included in this package",
+    "This release is intended to validate update detection, download, install, and relaunch"
   ]
 }
