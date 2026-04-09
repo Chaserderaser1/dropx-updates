@@ -1,11 +1,11 @@
 {
-  "version": "1.9.17",
+  "version": "1.9.18",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.17.zip",
-  "fileName": "DropXV1.9.17.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.18.zip",
+  "fileName": "DropXV1.9.18.zip",
   "notes": [
-    "Version-only updater test release for DropX 1.9.17",
+    "Version-only updater test release for DropX 1.9.18",
     "No meaningful feature change is included in this package",
-    "This release is intended to validate update detection, download, install, and relaunch"
+    "This release is intended to validate the relaunch fix from a 1.9.17 base build"
   ]
 }
