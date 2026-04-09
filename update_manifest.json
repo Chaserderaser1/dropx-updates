@@ -1,11 +1,11 @@
 {
-  "version": "1.9.21",
+  "version": "1.9.22",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.21.zip",
-  "fileName": "DropXV1.9.21.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.22.zip",
+  "fileName": "DropXV1.9.22.zip",
   "notes": [
-    "DropX 1.9.21",
-    "Centered the update prompt relative to the main DropX window",
-    "Includes the recent Discord invite and status polish"
+    "DropX 1.9.22",
+    "Updates the shared Discord invite link across the app and support surfaces",
+    "Includes recent website checkout and session UX polish"
   ]
 }
