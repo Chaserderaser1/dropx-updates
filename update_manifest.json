@@ -1,11 +1,11 @@
 {
-  "version": "1.9.19",
+  "version": "1.9.20",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.19.zip",
-  "fileName": "DropXV1.9.19.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.20.zip",
+  "fileName": "DropXV1.9.20.zip",
   "notes": [
-    "Version-only updater test release for DropX 1.9.19",
-    "No meaningful feature change is included in this package",
-    "This release is intended to validate the sanitized relaunch environment from a 1.9.18 base build"
+    "DropX 1.9.20",
+    "Updated the desktop Discord invite link",
+    "Fixed the main UI status so opening Discord no longer leaves the status stuck"
   ]
 }
