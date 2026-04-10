@@ -1,11 +1,11 @@
 {
-  "version": "1.9.22",
+  "version": "1.9.23",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.22.zip",
-  "fileName": "DropXV1.9.22.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.23.zip",
+  "fileName": "DropXV1.9.23.zip",
   "notes": [
-    "DropX 1.9.22",
-    "Updates the shared Discord invite link across the app and support surfaces",
-    "Includes recent website checkout and session UX polish"
+    "DropX 1.9.23",
+    "Aligns EXE and Discord account flows with website email verification/reset rules",
+    "Hardens checkout and identity consistency across app, bot, and backend"
   ]
 }
