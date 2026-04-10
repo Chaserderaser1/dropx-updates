@@ -1,11 +1,11 @@
 {
-  "version": "1.9.29",
+  "version": "1.9.30",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.29.zip",
-  "fileName": "DropXV1.9.29.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.30.zip",
+  "fileName": "DropXV1.9.30.zip",
   "notes": [
-    "DropX 1.9.29",
-    "Adds confirmation popup before resetting current password",
-    "Keeps centered reset/update dialog and signed-out security flow"
+    "DropX 1.9.30",
+    "Aligns reset-password behavior across website, EXE, and Discord",
+    "Keeps session active on reset request and enforces re-auth after actual password change"
   ]
 }
