@@ -1,11 +1,11 @@
 {
-  "version": "1.9.31",
+  "version": "1.9.32",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.31.zip",
-  "fileName": "DropXV1.9.31.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.32.zip",
+  "fileName": "DropXV1.9.32.zip",
   "notes": [
-    "DropX 1.9.31",
-    "Adds EXE auto purchase activation watch with centered license-activated popup",
-    "Removes auth-gate Recheck License UI and relies on automatic activation after checkout"
+    "DropX 1.9.32",
+    "Keeps users signed in after EXE email verification by refreshing session before post-verify license validation",
+    "Adds Discord /buy purchase watcher to post channel confirmation after license activation"
   ]
 }
