@@ -1,11 +1,11 @@
 {
-  "version": "1.9.44",
+  "version": "1.9.45",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.44.zip",
-  "fileName": "DropXV1.9.44.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.45.zip",
+  "fileName": "DropXV1.9.45.zip",
   "notes": [
-    "DropX 1.9.44",
-    "Fixes EXE entitlement gate to respect admin Mark Unpaid state immediately",
-    "Uses direct Firestore license status to prevent stale Stripe reactivation during app access checks"
+    "DropX 1.9.45",
+    "Hardens EXE login gate so unpaid or inactive license status cannot enter main UI",
+    "Removes historical purchased-flag fallback from paid-access checks in auth and checkout flow"
   ]
 }
