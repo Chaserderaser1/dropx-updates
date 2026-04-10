@@ -1,11 +1,11 @@
 {
-  "version": "1.9.23",
+  "version": "1.9.24",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.23.zip",
-  "fileName": "DropXV1.9.23.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.24.zip",
+  "fileName": "DropXV1.9.24.zip",
   "notes": [
-    "DropX 1.9.23",
-    "Aligns EXE and Discord account flows with website email verification/reset rules",
-    "Hardens checkout and identity consistency across app, bot, and backend"
+    "DropX 1.9.24",
+    "Removes Reset HWID from the pre-login auth page",
+    "Keeps HWID reset actions in the appropriate signed-in/main app flows"
   ]
 }
