@@ -1,11 +1,11 @@
 {
-  "version": "1.9.26",
+  "version": "1.9.27",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.26.zip",
-  "fileName": "DropXV1.9.26.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.27.zip",
+  "fileName": "DropXV1.9.27.zip",
   "notes": [
-    "DropX 1.9.26",
-    "Centers reset-password and updater completion popups to the app window",
-    "Adds explicit EXE email-verified completion popup and improves dialog positioning"
+    "DropX 1.9.27",
+    "Fixes updater prompt action row to always show explicit Yes/No choices",
+    "Stabilizes centered update dialog layout under long release notes"
   ]
 }
