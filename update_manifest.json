@@ -1,11 +1,11 @@
 {
-  "version": "1.9.40",
+  "version": "1.9.41",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.40.zip",
-  "fileName": "DropXV1.9.40.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.41.zip",
+  "fileName": "DropXV1.9.41.zip",
   "notes": [
-    "DropX 1.9.40",
-    "Compresses EXE Admin tab action button layout so labels stay visible on narrower windows",
-    "Splits admin actions into a compact multi-row grid to prevent button text clipping"
+    "DropX 1.9.41",
+    "Adds Check Updates button to main logged-in bottom status bar",
+    "Lets users manually trigger update prompt while signed in without returning to auth screen"
   ]
 }
