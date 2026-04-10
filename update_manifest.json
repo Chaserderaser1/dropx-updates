@@ -1,11 +1,11 @@
 {
-  "version": "1.9.47",
+  "version": "1.9.48",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.47.zip",
-  "fileName": "DropXV1.9.47.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.48.zip",
+  "fileName": "DropXV1.9.48.zip",
   "notes": [
-    "DropX 1.9.47",
-    "Fails closed in EXE when direct entitlement status cannot be verified",
-    "Enforces strict paid AND active checks across EXE and Discord license access logic"
+    "DropX 1.9.48",
+    "Adds runtime entitlement kill-switch before entering main UI",
+    "Forces return to auth screen if session health check detects unpaid or inactive status"
   ]
 }
