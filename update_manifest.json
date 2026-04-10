@@ -1,11 +1,11 @@
 {
-  "version": "1.9.43",
+  "version": "1.9.44",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.43.zip",
-  "fileName": "DropXV1.9.43.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.44.zip",
+  "fileName": "DropXV1.9.44.zip",
   "notes": [
-    "DropX 1.9.43",
-    "Fixes EXE Mark Unpaid admin action permission error by limiting update to allowed license fields",
-    "Restores immediate unpaid retest workflow from the admin panel"
+    "DropX 1.9.44",
+    "Fixes EXE entitlement gate to respect admin Mark Unpaid state immediately",
+    "Uses direct Firestore license status to prevent stale Stripe reactivation during app access checks"
   ]
 }
