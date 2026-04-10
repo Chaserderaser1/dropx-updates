@@ -1,11 +1,11 @@
 {
-  "version": "1.9.54",
+  "version": "1.9.55",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.54.zip",
-  "fileName": "DropXV1.9.54.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.55.zip",
+  "fileName": "DropXV1.9.55.zip",
   "notes": [
-    "DropX 1.9.54",
-    "Confirms activation from either new Stripe session id or new checkout completion timestamp",
-    "Improves post-purchase auto-validation reliability without reintroducing false paid confirmations"
+    "DropX 1.9.55",
+    "EXE: validate-license must succeed before License Activated dialog; retries for sync races",
+    "Discord: Firestore checkoutCompletedAt now parses timestampValue (purchase watcher + honest HWID messaging)"
   ]
 }
