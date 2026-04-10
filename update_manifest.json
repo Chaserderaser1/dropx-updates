@@ -1,11 +1,11 @@
 {
-  "version": "1.9.49",
+  "version": "1.9.50",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.49.zip",
-  "fileName": "DropXV1.9.49.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.50.zip",
+  "fileName": "DropXV1.9.50.zip",
   "notes": [
-    "DropX 1.9.49",
-    "Cleans up entitlement gate logic while preserving strict unpaid enforcement",
-    "Removes redundant status checks and keeps direct-status-first behavior consistent"
+    "DropX 1.9.50",
+    "Restores checkout confirmation reconciliation for EXE and Discord activation watchers",
+    "Keeps strict unpaid login gating while allowing payment-complete status polling to finalize activation"
   ]
 }
