@@ -1,11 +1,11 @@
 {
-  "version": "1.9.34",
+  "version": "1.9.35",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.34.zip",
-  "fileName": "DropXV1.9.34.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.35.zip",
+  "fileName": "DropXV1.9.35.zip",
   "notes": [
-    "DropX 1.9.34",
-    "Fixes EXE signed-in unpaid messaging after login to always show signed-in Buy Access flow",
-    "Stops auth-gate rebuild loop for restore/login unpaid states"
+    "DropX 1.9.35",
+    "Shows Buy Access + Log Out on EXE auth gate when already signed in without active access",
+    "Removes remaining Discord and website Recheck License wording in favor of automatic activation guidance"
   ]
 }
