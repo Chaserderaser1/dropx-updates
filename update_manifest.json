@@ -1,11 +1,11 @@
 {
-  "version": "1.9.39",
+  "version": "1.9.40",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.39.zip",
-  "fileName": "DropXV1.9.39.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.40.zip",
+  "fileName": "DropXV1.9.40.zip",
   "notes": [
-    "DropX 1.9.39",
-    "Adds Admin Access Mark Unpaid action in EXE to reset selected accounts for checkout retesting",
-    "Keeps account active false and paid false so checkout flow can be tested again"
+    "DropX 1.9.40",
+    "Compresses EXE Admin tab action button layout so labels stay visible on narrower windows",
+    "Splits admin actions into a compact multi-row grid to prevent button text clipping"
   ]
 }
