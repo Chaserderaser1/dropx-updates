@@ -1,11 +1,11 @@
 {
-  "version": "1.9.37",
+  "version": "1.9.38",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.37.zip",
-  "fileName": "DropXV1.9.37.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.38.zip",
+  "fileName": "DropXV1.9.38.zip",
   "notes": [
-    "DropX 1.9.37",
-    "Ensures auth page shows Buy Access plus Log Out after sign-in when access is not active",
-    "Keeps starter options restored after logout while preventing stale Sign In button state"
+    "DropX 1.9.38",
+    "Adds background activation watch on signed-in auth gate for purchases completed outside EXE",
+    "Shows License Activated popup and auto-enters main app when Discord/website purchase completes"
   ]
 }
