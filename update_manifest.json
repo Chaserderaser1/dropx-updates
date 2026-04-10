@@ -1,11 +1,11 @@
 {
-  "version": "1.9.50",
+  "version": "1.9.51",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.50.zip",
-  "fileName": "DropXV1.9.50.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.51.zip",
+  "fileName": "DropXV1.9.51.zip",
   "notes": [
-    "DropX 1.9.50",
-    "Restores checkout confirmation reconciliation for EXE and Discord activation watchers",
-    "Keeps strict unpaid login gating while allowing payment-complete status polling to finalize activation"
+    "DropX 1.9.51",
+    "Speeds up EXE and Discord payment confirmation polling with fast-first cadence",
+    "Uses short initial intervals and gradual backoff to reduce perceived activation delay"
   ]
 }
