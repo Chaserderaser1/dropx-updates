@@ -1,11 +1,11 @@
 {
-  "version": "1.9.52",
+  "version": "1.9.53",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.52.zip",
-  "fileName": "DropXV1.9.52.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.53.zip",
+  "fileName": "DropXV1.9.53.zip",
   "notes": [
-    "DropX 1.9.52",
-    "Prevents false purchase confirmations from historical Stripe reconcile paths",
-    "Requires real paid status updates for both Discord and EXE activation confirmation"
+    "DropX 1.9.53",
+    "Confirms activation only when a new Stripe session is detected after checkout starts",
+    "Prevents false paid flips while restoring automatic post-purchase confirmations"
   ]
 }
