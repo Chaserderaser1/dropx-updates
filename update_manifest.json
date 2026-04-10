@@ -1,11 +1,11 @@
 {
-  "version": "1.9.28",
+  "version": "1.9.29",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.28.zip",
-  "fileName": "DropXV1.9.28.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.29.zip",
+  "fileName": "DropXV1.9.29.zip",
   "notes": [
-    "DropX 1.9.28",
-    "Guarantees updater Yes/No buttons stay visible with dynamic dialog sizing",
-    "Ensures password reset from main UI actually returns to signed-out auth screen"
+    "DropX 1.9.29",
+    "Adds confirmation popup before resetting current password",
+    "Keeps centered reset/update dialog and signed-out security flow"
   ]
 }
