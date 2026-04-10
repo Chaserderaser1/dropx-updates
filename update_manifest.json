@@ -1,11 +1,11 @@
 {
-  "version": "1.9.46",
+  "version": "1.9.47",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.46.zip",
-  "fileName": "DropXV1.9.46.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.47.zip",
+  "fileName": "DropXV1.9.47.zip",
   "notes": [
-    "DropX 1.9.46",
-    "Enforces strict paid+active status confirmation before EXE unlocks main UI",
-    "Applies the same strict check to login, restore, and auto-activation paths to prevent stale access grants"
+    "DropX 1.9.47",
+    "Fails closed in EXE when direct entitlement status cannot be verified",
+    "Enforces strict paid AND active checks across EXE and Discord license access logic"
   ]
 }
