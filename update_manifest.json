@@ -1,11 +1,11 @@
 {
-  "version": "1.9.35",
+  "version": "1.9.36",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.35.zip",
-  "fileName": "DropXV1.9.35.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.36.zip",
+  "fileName": "DropXV1.9.36.zip",
   "notes": [
-    "DropX 1.9.35",
-    "Shows Buy Access + Log Out on EXE auth gate when already signed in without active access",
-    "Removes remaining Discord and website Recheck License wording in favor of automatic activation guidance"
+    "DropX 1.9.36",
+    "Fixes auth-gate logout flow to always restore the starter sign-in/create-account page",
+    "Prevents users from being stuck on Buy Access plus Log Out after logging out before purchase"
   ]
 }
