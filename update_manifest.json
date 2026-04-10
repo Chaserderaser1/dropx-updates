@@ -1,11 +1,11 @@
 {
-  "version": "1.9.42",
+  "version": "1.9.43",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.42.zip",
-  "fileName": "DropXV1.9.42.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.43.zip",
+  "fileName": "DropXV1.9.43.zip",
   "notes": [
-    "DropX 1.9.42",
-    "Updates EXE admin Mark Unpaid action to set manualUnpaid flag for cross-platform checkout retest consistency",
-    "Prevents stale paid reactivation from historical Stripe sessions until a new purchase is completed"
+    "DropX 1.9.43",
+    "Fixes EXE Mark Unpaid admin action permission error by limiting update to allowed license fields",
+    "Restores immediate unpaid retest workflow from the admin panel"
   ]
 }
