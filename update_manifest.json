@@ -1,11 +1,11 @@
 {
-  "version": "1.9.51",
+  "version": "1.9.52",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.51.zip",
-  "fileName": "DropXV1.9.51.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.52.zip",
+  "fileName": "DropXV1.9.52.zip",
   "notes": [
-    "DropX 1.9.51",
-    "Speeds up EXE and Discord payment confirmation polling with fast-first cadence",
-    "Uses short initial intervals and gradual backoff to reduce perceived activation delay"
+    "DropX 1.9.52",
+    "Prevents false purchase confirmations from historical Stripe reconcile paths",
+    "Requires real paid status updates for both Discord and EXE activation confirmation"
   ]
 }
