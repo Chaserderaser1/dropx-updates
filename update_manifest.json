@@ -1,11 +1,11 @@
 {
-  "version": "1.9.24",
+  "version": "1.9.25",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.24.zip",
-  "fileName": "DropXV1.9.24.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.25.zip",
+  "fileName": "DropXV1.9.25.zip",
   "notes": [
-    "DropX 1.9.24",
-    "Removes Reset HWID from the pre-login auth page",
-    "Keeps HWID reset actions in the appropriate signed-in/main app flows"
+    "DropX 1.9.25",
+    "Moves Reset Password to main UI and cleans up pre-login button layout",
+    "Centers update prompt flow and removes HWID password dialog flash"
   ]
 }
