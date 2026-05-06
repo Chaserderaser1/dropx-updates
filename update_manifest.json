@@ -1,11 +1,11 @@
 {
-  "version": "1.9.55",
+  "version": "1.9.56",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.55.zip",
-  "fileName": "DropXV1.9.55.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.56.zip",
+  "fileName": "DropXV1.9.56.zip",
   "notes": [
-    "DropX 1.9.55",
-    "EXE: validate-license must succeed before License Activated dialog; retries for sync races",
-    "Discord: Firestore checkoutCompletedAt now parses timestampValue (purchase watcher + honest HWID messaging)"
+    "DropX 1.9.56",
+    "Restores prior activation flow: confirm from validate_license + Firestore; main UI gates on get_license_status",
+    "Slower checkout polling; Discord watcher reverted to session-based detection and original confirm message"
   ]
 }
