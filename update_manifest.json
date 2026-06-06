@@ -1,11 +1,13 @@
 {
-  "version": "1.9.56",
+  "version": "1.9.59",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.56.zip",
-  "fileName": "DropXV1.9.56.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.59.zip",
+  "fileName": "DropXV1.9.59.zip",
   "notes": [
-    "DropX 1.9.56",
-    "Restores prior activation flow: confirm from validate_license + Firestore; main UI gates on get_license_status",
-    "Slower checkout polling; Discord watcher reverted to session-based detection and original confirm message"
+    "DropX 1.9.59",
+    "Incogniton: save/load profile backups on Pokemon Center tab (essential session files only, fast progress)",
+    "Incogniton: auto-start local API when Harvester needs port 35000",
+    "Whatnot: bundled bot + launch path fixes for EXE installs",
+    "Whatnot bot: pair-lock alternation after wins, followed-host recovery, OCR/speed improvements"
   ]
 }
