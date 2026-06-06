@@ -1,14 +1,16 @@
 {
-  "version": "1.9.60",
+  "version": "1.9.61",
   "packageType": "zip",
-  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.60.zip",
-  "fileName": "DropXV1.9.60.zip",
+  "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.61.zip",
+  "fileName": "DropXV1.9.61.zip",
   "whatnotRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/WhatnotRuntime.zip",
   "whatnotRuntimeVersion": "1",
+  "harvesterRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/HarvesterRuntime.zip",
+  "harvesterRuntimeVersion": "1",
   "notes": [
-    "DropX 1.9.60",
-    "Whatnot plug-and-play: bundled platform-tools/adb.exe in the DropX folder",
-    "First Launch Whatnot auto-downloads WhatnotBot + overlay runtime (one-time, no Python/pip/ADB install)",
-    "Phone still needs USB debugging enabled and Whatnot logged in"
+    "DropX 1.9.61",
+    "Harvester plug-and-play: first Launch Harvester auto-downloads bundled Node runtime (no Node.js/npm install)",
+    "Whatnot plug-and-play unchanged: bundled adb + one-time Whatnot runtime download",
+    "Incogniton desktop app still required for Pokemon Center harvester"
   ]
 }
