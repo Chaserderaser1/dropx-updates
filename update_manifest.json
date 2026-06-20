@@ -4,13 +4,12 @@
   "downloadUrl": "https://raw.githubusercontent.com/Chaserderaser1/dropx-updates/main/DropXV1.9.61.zip",
   "fileName": "DropXV1.9.61.zip",
   "whatnotRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/WhatnotRuntime.zip",
-  "whatnotRuntimeVersion": "1",
+  "whatnotRuntimeVersion": "2",
   "harvesterRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/HarvesterRuntime.zip",
   "harvesterRuntimeVersion": "1",
   "notes": [
-    "DropX 1.9.61",
-    "Harvester plug-and-play: first Launch Harvester auto-downloads bundled Node runtime (no Node.js/npm install)",
-    "Whatnot plug-and-play unchanged: bundled adb + one-time Whatnot runtime download",
-    "Incogniton desktop app still required for Pokemon Center harvester"
+    "Whatnot runtime v2 published (6/18/2026 WhatnotBot + WhatnotOverlay build)",
+    "Giveaway enter gating, fresh-pair detection, and overlay fixes included",
+    "New installs: first Launch Whatnot auto-downloads runtime. Existing users: update DropX to 1.9.65+ to re-fetch runtime v2"
   ]
 }
