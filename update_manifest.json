@@ -1,8 +1,8 @@
 {
-  "version": "1.9.324",
+  "version": "1.9.325",
   "packageType": "zip",
-  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.324/DropXV1.9.324.zip",
-  "fileName": "DropXV1.9.324.zip",
+  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.325/DropXV1.9.325.zip",
+  "fileName": "DropXV1.9.325.zip",
   "whatnotRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/WhatnotRuntime.zip",
   "whatnotRuntimeVersion": "12",
   "harvesterRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/HarvesterRuntime.zip",
@@ -13,10 +13,15 @@
   "harvesterRuntimeSha256": "5aa577148c49a321f43abebb6044714066c74b040c8cfc94d4ceaf7b2b3a0613",
   "dropxRuntimeSha256": "23c4da38ddd7a93a27ac9a2890cf1a0dc6e2454af7468da6779fb1f7702fbf43",
   "notes": [
-    "new: Manage a saved account's card & address \u2014 swap the card, add or replace the shipping address, and see the full address per account",
-    "fix: Account generation no longer errors on the SMS balance check",
-    "privacy: Optional anonymous usage stats to improve DropX \u2014 opt out anytime under 'Privacy & usage data'"
+    "ui: Win rate and biggest odds this week now sit at the top of the Giveaways panel",
+    "new: Message all sellers \u2014 message every gift-card win's seller in one click",
+    "new: Write your own message (with a photo) to a seller from any gift-card win",
+    "fix: \u201cMessage seller\u201d no longer flips back to \u201cnot messaged\u201d",
+    "ui: Buyer-appreciation giveaways show in the live feed with viewers and a Watch button",
+    "new: Auto-fill your email pool to a target \u2014 a batch every hour, hands-off",
+    "fix: No more stray command window when creating an account by hand or signing in",
+    "ui: Replace a declined card right from the Card Vault"
   ],
-  "sha256": "588260a91574403b39763af9e023808495ed4a5f3b2ae67fe58069ebab23dc62",
-  "signature": "EjqM0M7pxaJbng/irozR49wgz0zuL8MsH91eUSgVeN8XZfui98qA8aiDYHlHC3VTgCTjSUMSJgurWPG2RhiRAg=="
+  "sha256": "83c4c83a16bf344916a05f831a6efdb26396de8584faf1ad5114cdb798f5ef63",
+  "signature": "w/UW0RvuygOmoCdP4TAJe0fZez0gMwb+Qtg35snkTDQiMiHc7SkbJbjiyuZj15cb71/FzVVQV4ssiroZPM8cCw=="
 }
