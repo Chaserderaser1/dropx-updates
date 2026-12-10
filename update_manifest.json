@@ -1,8 +1,8 @@
 {
-  "version": "1.9.336",
+  "version": "1.9.337",
   "packageType": "zip",
-  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.336/DropXV1.9.336.zip",
-  "fileName": "DropXV1.9.336.zip",
+  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.337/DropXV1.9.337.zip",
+  "fileName": "DropXV1.9.337.zip",
   "whatnotRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/WhatnotRuntime.zip",
   "whatnotRuntimeVersion": "13",
   "harvesterRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/HarvesterRuntime.zip",
@@ -12,7 +12,7 @@
   "whatnotRuntimeSha256": "9accf5234f55ec893e50492df33210fca12d43a4e61132a56349e787a6a73fd7",
   "harvesterRuntimeSha256": "5aa577148c49a321f43abebb6044714066c74b040c8cfc94d4ceaf7b2b3a0613",
   "dropxRuntimeSha256": "23c4da38ddd7a93a27ac9a2890cf1a0dc6e2454af7468da6779fb1f7702fbf43",
-  "notes": "DropX 1.9.336 - sealed; update channel moving to DropX servers. Settings/license/cookies preserved.",
-  "sha256": "dd3c2b53d8809ae2314a580bf96818793e40cc4b5b3790eb7638c065efe8d439",
-  "signature": "uE/anI3dfFc9xmKe6uwGRTbX1fWgAaqp4TiN/VsnMRfF0ZgquT8zxTqxuXfeAFhPi0GwjD2FcPj9AlCYTFEnCA=="
+  "notes": "DropX 1.9.337 - sealed; first-party update channel. Settings/license/cookies preserved.",
+  "sha256": "a7fbd7d243dcc84a19ec850f07af21b42efa2e22cffbd2b5da4200c6c2b14ebe",
+  "signature": "/GMEEzq0xhiv9zp4ZnuACqfJij0CBhw9I14IWl6A3WjK5HuDj+rZDpnusqURooIsxWN07+H3MjLEXe21heLlDQ=="
 }
