@@ -1,8 +1,8 @@
 {
-  "version": "1.9.334",
+  "version": "1.9.335",
   "packageType": "zip",
-  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.334/DropXV1.9.334.zip",
-  "fileName": "DropXV1.9.334.zip",
+  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.335/DropXV1.9.335.zip",
+  "fileName": "DropXV1.9.335.zip",
   "whatnotRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/WhatnotRuntime.zip",
   "whatnotRuntimeVersion": "13",
   "harvesterRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/HarvesterRuntime.zip",
@@ -12,7 +12,7 @@
   "whatnotRuntimeSha256": "9accf5234f55ec893e50492df33210fca12d43a4e61132a56349e787a6a73fd7",
   "harvesterRuntimeSha256": "5aa577148c49a321f43abebb6044714066c74b040c8cfc94d4ceaf7b2b3a0613",
   "dropxRuntimeSha256": "23c4da38ddd7a93a27ac9a2890cf1a0dc6e2454af7468da6779fb1f7702fbf43",
-  "notes": "DropX 1.9.334 - sealed-crown build; license-gated in-app update (no unlicensed update); backend hardening. Your settings, license and cookies are preserved across the update.",
-  "sha256": "27fbfa396c32ec0405620e7680df53be2f0501076140c68eeab52ee3e6a23675",
-  "signature": "SVKYeiFOYCOQQNMos4G3AZC0mVuyyDek8k2pdSiFEyyXLstXW1eWYfXhGMZ1gvLP6JwzkDhkEHv6r8acqd+LCA=="
+  "notes": "DropX 1.9.335 - sealed build; update channel moving to DropX servers. Settings, license and cookies preserved.",
+  "sha256": "99f317c1e6efffaab90a114814ce50b38b4801a1da633c32752d1aeefb869786",
+  "signature": "+zT8z3iALkwdC7BDnd3VS5TzV6vCwuOX/a7vW6s+TYc1fgtqe+20ec8pavK3CLnNFPUVwnpRPUC2IM2BHlAtCw=="
 }
