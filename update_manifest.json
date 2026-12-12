@@ -1,8 +1,8 @@
 {
-  "version": "1.9.337",
+  "version": "1.9.338",
   "packageType": "zip",
-  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.337/DropXV1.9.337.zip",
-  "fileName": "DropXV1.9.337.zip",
+  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.338/DropXV1.9.338.zip",
+  "fileName": "DropXV1.9.338.zip",
   "whatnotRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/WhatnotRuntime.zip",
   "whatnotRuntimeVersion": "13",
   "harvesterRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/HarvesterRuntime.zip",
@@ -12,7 +12,15 @@
   "whatnotRuntimeSha256": "9accf5234f55ec893e50492df33210fca12d43a4e61132a56349e787a6a73fd7",
   "harvesterRuntimeSha256": "5aa577148c49a321f43abebb6044714066c74b040c8cfc94d4ceaf7b2b3a0613",
   "dropxRuntimeSha256": "23c4da38ddd7a93a27ac9a2890cf1a0dc6e2454af7468da6779fb1f7702fbf43",
-  "notes": "DropX 1.9.337 - sealed; first-party update channel. Settings/license/cookies preserved.",
-  "sha256": "a7fbd7d243dcc84a19ec850f07af21b42efa2e22cffbd2b5da4200c6c2b14ebe",
-  "signature": "/GMEEzq0xhiv9zp4ZnuACqfJij0CBhw9I14IWl6A3WjK5HuDj+rZDpnusqURooIsxWN07+H3MjLEXe21heLlDQ=="
+  "preferInstaller": false,
+  "installerUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.338/DropX-Setup-1.9.338.exe",
+  "installerVersion": "1.9.338",
+  "installerSha256": "3ba5ba10b67848e04b6cdbf3e21dcd3050a3fd638c35eed9f44ecb1417286f66",
+  "notes": [
+    "security: Strengthened license protection and update integrity",
+    "security: Whatnot account tools now run server-side for reliability",
+    "fix: Background-task stability improvements"
+  ],
+  "sha256": "d8f43d69d9f72c32ae0834af3e6983384bc09d2a9043f7aeda279f035f5bce31",
+  "signature": "RKJOSnO3VBF+nwjLTsqtOb/8EaDof3OVs3nCj+LKTQFb/3yDA1MkwOzCwyTuUnlnOocNvo5CZzzr9EnlFsd5Dg=="
 }
