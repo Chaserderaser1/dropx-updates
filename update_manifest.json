@@ -1,8 +1,8 @@
 {
-  "version": "1.9.338",
+  "version": "1.9.339",
   "packageType": "zip",
-  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.338/DropXV1.9.338.zip",
-  "fileName": "DropXV1.9.338.zip",
+  "downloadUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.339/DropXV1.9.339.zip",
+  "fileName": "DropXV1.9.339.zip",
   "whatnotRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/WhatnotRuntime.zip",
   "whatnotRuntimeVersion": "13",
   "harvesterRuntimeUrl": "https://media.githubusercontent.com/media/Chaserderaser1/dropx-updates/main/HarvesterRuntime.zip",
@@ -13,14 +13,15 @@
   "harvesterRuntimeSha256": "5aa577148c49a321f43abebb6044714066c74b040c8cfc94d4ceaf7b2b3a0613",
   "dropxRuntimeSha256": "23c4da38ddd7a93a27ac9a2890cf1a0dc6e2454af7468da6779fb1f7702fbf43",
   "preferInstaller": false,
-  "installerUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.338/DropX-Setup-1.9.338.exe",
-  "installerVersion": "1.9.338",
-  "installerSha256": "3ba5ba10b67848e04b6cdbf3e21dcd3050a3fd638c35eed9f44ecb1417286f66",
+  "installerUrl": "https://github.com/Chaserderaser1/dropx-updates/releases/download/v1.9.339/DropX-Setup-1.9.339.exe",
+  "installerVersion": "1.9.339",
+  "installerSha256": "af0fca53a941cd633e983d1fcf11a6cc6e4994e59908803e1ab6c9d13094f77e",
   "notes": [
-    "security: Strengthened license protection and update integrity",
-    "security: Whatnot account tools now run server-side for reliability",
-    "fix: Background-task stability improvements"
+    "fix: Whatnot - creating an account by hand and signing in by hand work again (no more \"Invalid registration data\")",
+    "new: One-click Repair when an install is damaged",
+    "perf: Much smaller download - the installer now fetches about 60 MB instead of 300 MB",
+    "security: Stronger protection for the license and update path"
   ],
-  "sha256": "d8f43d69d9f72c32ae0834af3e6983384bc09d2a9043f7aeda279f035f5bce31",
-  "signature": "RKJOSnO3VBF+nwjLTsqtOb/8EaDof3OVs3nCj+LKTQFb/3yDA1MkwOzCwyTuUnlnOocNvo5CZzzr9EnlFsd5Dg=="
+  "sha256": "aee200beaf7ce11992700d5f3571065c070fee2be25800d3840dfb82d668879c",
+  "signature": "3r50mF7sEIc31aXe6ugpH2cS2VzUR7ITKnaXkA8S8+tVyIEr6nHXQ9cubNMo9FX4yQs8ytmlACfEn8EuXCqqDg=="
 }
